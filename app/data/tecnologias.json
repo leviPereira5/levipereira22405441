@@ -1,0 +1,86 @@
+[
+  {
+    "title": "HTML",
+    "image": "html.svg",
+    "description": "Linguagem de marcação que define a estrutura e o conteúdo das páginas web.",
+    "rating": 5
+  },
+  {
+    "title": "CSS",
+    "image": "css.svg",
+    "description": "Linguagem de estilos usada para definir cores, layout e aparência das páginas.",
+    "rating": 4
+  },
+  {
+    "title": "Tailwind CSS",
+    "image": "tailwindcss.svg",
+    "description": "Framework CSS utility-first que permite estilizar diretamente no HTML com classes.",
+    "rating": 5
+  },
+  {
+    "title": "JavaScript",
+    "image": "javascript.svg",
+    "description": "Linguagem de programação que dá interatividade e dinamismo às páginas web.",
+    "rating": 4
+  },
+  {
+    "title": "TypeScript",
+    "image": "typescript.svg",
+    "description": "Superset do JavaScript com tipagem estática, tornando o código mais seguro e escalável.",
+    "rating": 4
+  },
+  {
+    "title": "JSON",
+    "image": "json.svg",
+    "description": "Formato leve de texto para guardar e trocar dados estruturados entre sistemas.",
+    "rating": 3
+  },
+  {
+    "title": "API RESTful",
+    "image": "api.svg",
+    "description": "Arquitetura de comunicação entre cliente e servidor através de pedidos HTTP (GET, POST, PUT, DELETE).",
+    "rating": 4
+  },
+  {
+    "title": "Swagger",
+    "image": "swagger.svg",
+    "description": "Ferramenta para documentar e testar APIs RESTful de forma interativa.",
+    "rating": 3
+  },
+  {
+    "title": "GitHub",
+    "image": "github.svg",
+    "description": "Plataforma de alojamento de código com controlo de versões baseado em Git.",
+    "rating": 5
+  },
+  {
+    "title": "Codespaces",
+    "image": "githubcodespaces.svg",
+    "description": "Ambiente de desenvolvimento na cloud, integrado no GitHub e acessível pelo browser.",
+    "rating": 4
+  },
+  {
+    "title": "GitHub Pages",
+    "image": "githubpages.svg",
+    "description": "Serviço do GitHub para publicar sites estáticos diretamente a partir de um repositório.",
+    "rating": 3
+  },
+  {
+    "title": "React.js",
+    "image": "react.svg",
+    "description": "Biblioteca JavaScript para construir interfaces com componentes reutilizáveis.",
+    "rating": 5
+  },
+  {
+    "title": "Next.js",
+    "image": "nextjs.svg",
+    "description": "Framework React com roteamento automático, renderização no servidor e otimizações.",
+    "rating": 5
+  },
+  {
+    "title": "Vercel",
+    "image": "vercel.svg",
+    "description": "Plataforma de deploy na cloud, ideal para publicar aplicações Next.js.",
+    "rating": 4
+  }
+]
