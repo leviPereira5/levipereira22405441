@@ -23,27 +23,28 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en">
-      <body className='flex flex-col justify-start gap-4 p-20 items-center min-h-screen'>
+      <body className='flex flex-col justify-start gap-6 px-4 py-10 md:px-10 items-center min-h-screen bg-slate-100 text-slate-800'>
 
-        <header className="flex flex-col items-center">
-          <h1>React & Next.js</h1>
+        <header className="flex flex-col items-center gap-3">
+          <h1 className="text-indigo-700">React & Next.js</h1>
 
-          <nav className="flex gap-4">
+          <nav className="flex flex-wrap justify-center gap-1 bg-white rounded-full px-2 py-1.5 shadow-sm ring-1 ring-slate-200 text-sm font-medium [&>a]:px-3 [&>a]:py-1 [&>a]:rounded-full [&>a:hover]:bg-indigo-50 [&>a:hover]:text-indigo-700 [&>a]:transition-colors">
             <Link href="/">Intro</Link>
             <Link href="/sobre">Sobre</Link>
             <Link href="/caracteristicas">Caracteristicas</Link>
             <Link href="/tecnologias">Tecnologias</Link>
             <Link href="/contador">Contador</Link>
             <Link href="/input">Input</Link>
+            <Link href="/produtos">Produtos</Link>
           </nav>
 
         </header>
 
-        <main className="bg-blue-200 p-5 rounded-2xl max-w-2xl min-h-[70vh]">
+        <main className="bg-slate-50 p-6 md:p-8 rounded-3xl ring-1 ring-slate-200 shadow-sm max-w-6xl w-full min-h-[70vh]">
           {children}
         </main>
 
-        <footer>DIW <Relogio /></footer>
+        <footer className="text-sm text-slate-500">DIW <Relogio /></footer>
 
       </body>
     </html>
